@@ -205,6 +205,9 @@ Displayed at the top for quick insights:
 
 ### 🔹 Stacked Column Chart – *Quantity by Category and Region*
 
+<img width="529" height="288" alt="{DDB5E430-9A17-46E5-AA7C-DDCEDF759824}" src="https://github.com/user-attachments/assets/ffcce5d1-6890-4703-837e-5a40fbd14709" />
+
+
 * Axis: Category
 * Legend: Region
 * Value: Quantity
@@ -218,6 +221,8 @@ Displayed at the top for quick insights:
 
 ### 🔹 Bar Chart – *Average Sales per Region*
 
+<img width="461" height="287" alt="{E17D082C-57E9-49AA-A637-7B74B83790E1}" src="https://github.com/user-attachments/assets/cc255f2b-0f35-4722-b323-f57314f73e2f" />
+
 * X-axis: Average Sales
 * Y-axis: Region
 
@@ -229,6 +234,9 @@ Displayed at the top for quick insights:
 ---
 
 ### 🔹 Bar Chart – *Max Unit Price by Category*
+
+<img width="432" height="285" alt="{9F3AD6AC-BD83-443A-89C1-462393B00876}" src="https://github.com/user-attachments/assets/965d62b8-5c77-4ad5-a861-85a817b5382c" />
+
 
 * Axis: Category
 * Value: Max Unit Price
@@ -242,6 +250,9 @@ Displayed at the top for quick insights:
 
 ### 🔹 Pie Chart – *Distinct Customers by Region*
 
+<img width="454" height="283" alt="{F8219398-6873-448A-A6E5-7CA5E0E74261}" src="https://github.com/user-attachments/assets/8c5e4149-958f-41e0-a0ea-3ad6ae1234e9" />
+
+
 * Legend: Region
 * Values: Distinct Customers
 
@@ -254,6 +265,14 @@ Displayed at the top for quick insights:
 
 ### 🔹 Slicers (Filters)
 
+<img width="685" height="379" alt="{09ACA326-3B6D-4364-8912-2507118CA384}" src="https://github.com/user-attachments/assets/72ec87d9-37e2-4a26-ad66-c09fe2f49f0c" />
+
+
+<img width="688" height="375" alt="{A2DEA5EC-890D-4EF3-9E17-D9C60F83E3C2}" src="https://github.com/user-attachments/assets/e2e877d3-0b59-4325-8f24-32e50c54c5d2" />
+
+<img width="840" height="385" alt="{80A0B267-BBAE-4F47-B640-F2CF2283227C}" src="https://github.com/user-attachments/assets/1403a970-903e-4177-8455-2b77ec662ed9" />
+
+
 * Region
 * Category
 
@@ -265,6 +284,8 @@ Displayed at the top for quick insights:
 ---
 
 ### 🔹 Measures Table (Reference Panel)
+
+<img width="959" height="395" alt="{7F441C0F-40C9-4600-A234-AE72EB0E58E8}" src="https://github.com/user-attachments/assets/5d33d01d-a5f5-4283-8230-30cdea90889d" />
 
 * Displays:
 
