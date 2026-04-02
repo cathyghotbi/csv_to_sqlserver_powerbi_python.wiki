@@ -191,6 +191,8 @@ Displayed at the top for quick insights:
 
 ### 🔹 Bar Chart – *Sum of Quantity by Region*
 
+<img width="622" height="355" alt="{92A2AD3A-0578-4A63-BD5A-2ED62337615B}" src="https://github.com/user-attachments/assets/5f8b0d1e-e437-4669-b42e-0d9f963e7016" />
+
 * X-axis: Region
 * Y-axis: Total Quantity
 
