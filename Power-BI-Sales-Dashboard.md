@@ -177,6 +177,21 @@ CALCULATE(
 * Filters revenue specifically for Europe
 * Demonstrates context filtering
 
+
+#### 🔍 Why use `CALCULATE`?
+
+Because **`CALCULATE` changes the filter context**
+
+#### What happens internally:
+
+* Takes current filters
+* Adds/overrides:
+
+  ```
+  Sales[Region] = "Europe"
+  ```
+* Recomputes `[Total Sales Amount]` under that filter
+
 ---
 
 ## 📈 Visuals Breakdown
