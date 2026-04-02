@@ -151,15 +151,12 @@ AVERAGEX(
 ### Step-by-step:
 
 1. **`VALUES(Sales[Region])`**
-
    * Returns a list of unique regions
    * Example: `{North, South, East, West}`
 
 2. **`AVERAGEX(...)`**
-
    * Iterates (loops) over each region
    * For each region, it evaluates:
-
      ```
      [Total Sales Amount]
      ```
