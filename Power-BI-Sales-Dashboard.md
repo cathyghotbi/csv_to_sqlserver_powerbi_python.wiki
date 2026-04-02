@@ -148,15 +148,23 @@ AVERAGEX(
 * Calculates average revenue across regions
 * Iterates through each region
 
-Step-by-step:
-* * 1. VALUES(Sales[Region])
-* * * * Returns a list of unique regions
-* * * * Example: {North, South, East, West}
-* * 2. AVERAGEX(...)
-* * * * Iterates (loops) over each region
-* * * * For each region, it evaluates:
-* * * * [Total Sales Amount]
-* * * * Then averages those results
+### Step-by-step:
+
+1. **`VALUES(Sales[Region])`**
+
+   * Returns a list of unique regions
+   * Example: `{North, South, East, West}`
+
+2. **`AVERAGEX(...)`**
+
+   * Iterates (loops) over each region
+   * For each region, it evaluates:
+
+     ```
+     [Total Sales Amount]
+     ```
+   * Then averages those results
+
 ---
 
 ### 10. Sales Europe Only
