@@ -190,6 +190,13 @@ Group by:
 
 **Tasks:**
 
+<img width="840" height="421" alt="{EAEB1D84-6534-4E2A-982B-7DA97A07C341}" src="https://github.com/user-attachments/assets/dcb96f57-7902-4861-90ac-6837bef29feb" />
+
+<img width="847" height="327" alt="{816A66D7-0ED7-401F-B710-2CFD4CF4E911}" src="https://github.com/user-attachments/assets/e81685b5-a73e-49dc-be62-b10a930fc431" />
+
+<img width="847" height="331" alt="{BBF4977A-6D38-4D96-B595-51E74924C6F5}" src="https://github.com/user-attachments/assets/ba4be259-b650-4958-be9b-94f9d77e2c73" />
+
+
 1. Pivot:
 
    * Show total Quantity per Category per Region
