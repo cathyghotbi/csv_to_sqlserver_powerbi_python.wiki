@@ -282,9 +282,9 @@ From Power BI practitioners:
 ---
 
 
-# How to for some of the steps:
----
-# How to create `IsDiscountMissing` in a couple of ways depending on whether you're working in **Power Query** or using **DAX**.
+## How to for some of the steps:
+
+## How to create `IsDiscountMissing` in a couple of ways depending on whether you're working in **Power Query** or using **DAX**.
 
 # 🧹 Option 1: Power Query (Recommended for cleaning stage)
 
