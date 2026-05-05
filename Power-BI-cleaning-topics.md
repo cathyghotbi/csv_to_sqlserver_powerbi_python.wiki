@@ -681,6 +681,8 @@ After profiling, you should know:
 
 ---
 
+https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/
+
 [1]: https://learn.microsoft.com/en-in/training/modules/clean-data-power-bi/?utm_source=chatgpt.com "Clean, Transform, and Load Data in Power BI - Training | Microsoft Learn"
 [2]: https://www.reddit.com/r/PowerBI/comments/1rnss4a/need_help_cleaning_a_messy_superstore_dataset_in/?utm_source=chatgpt.com "“Need Help Cleaning a Messy Superstore Dataset in Power BI”"
 
