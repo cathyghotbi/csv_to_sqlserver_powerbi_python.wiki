@@ -1,4 +1,4 @@
-Hands-on practice exercises with the dataset below on Power BI cleaning topics 
+Hands-on practice exercises with the GPT on dataset below on Power BI cleaning topics 
 ---
 
 # 🧠 Your Dataset (context)
