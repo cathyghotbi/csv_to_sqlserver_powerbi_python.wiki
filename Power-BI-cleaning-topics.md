@@ -30,6 +30,13 @@ You have:
    * Option A: Replace with `0`
    * Option B: Replace with **average discount per category**
 
+<img width="743" height="207" alt="{CC5BBFBB-E96F-4447-A8B2-C5FF601E0E39}" src="https://github.com/user-attachments/assets/aac5393c-971e-482e-bcad-c968cc8d8843" />
+
+<img width="759" height="277" alt="{E686EBBB-BD9A-4EAD-A8BB-49CA31DEDB7B}" src="https://github.com/user-attachments/assets/1747cf23-d269-4f9b-ae2b-deca3d13fdc2" />
+
+<img width="761" height="233" alt="{341D167E-12B1-45F0-B613-2552B8D3A0B3}" src="https://github.com/user-attachments/assets/1a1d9902-0e46-4521-a5c1-34dbbaca466c" />
+
+
 2. Identify inconsistent values:
 
    * Are all Regions consistent? (e.g., "Europe", "Asia", "North America")
@@ -40,9 +47,13 @@ You have:
    * Check if `OrderID` is unique
    * If not → remove duplicates
 
+<img width="224" height="202" alt="{6C7CB4B5-B1B2-4709-AEC1-52407B643527}" src="https://github.com/user-attachments/assets/ea9121bc-72bb-40c3-ac95-0dbe04e22ab6" />
+
 👉 Bonus:
 
 * Create a column: `IsDiscountMissing` (TRUE/FALSE)
+
+<img width="754" height="315" alt="{A7C7D0F7-07BD-4136-9804-A3688192751F}" src="https://github.com/user-attachments/assets/8323d604-1697-469a-adc1-e85458788566" />
 
 ---
 
@@ -56,6 +67,8 @@ You have:
 
    * "Electronics" → "Tech"
    * "Furniture" → "Home"
+
+<img width="761" height="238" alt="{982F28D1-82C6-4941-B715-6C7DAE132117}" src="https://github.com/user-attachments/assets/483305c5-5fcb-4dab-8fe8-fd86628e527a" />
 
 2. Standardize Region:
 
@@ -72,6 +85,8 @@ You have:
 ---
 
 ## 3. 📊 Profile your data
+
+<img width="834" height="392" alt="{6D6780FC-AB27-4B29-A74C-668C9D0CC82A}" src="https://github.com/user-attachments/assets/e8eb5e7b-136d-4327-a524-65f4c6bee55f" />
 
 *(Column quality, distribution, profiling)*
 
@@ -96,7 +111,7 @@ You have:
   * Highest UnitPrice?
   * Highest Quantity?
 
-
+<img width="847" height="422" alt="{71D823A7-2BD0-4C65-B78C-DC45786588F3}" src="https://github.com/user-attachments/assets/6edc0a6c-6af1-46ae-b060-095270db4195" />
 
 
 
