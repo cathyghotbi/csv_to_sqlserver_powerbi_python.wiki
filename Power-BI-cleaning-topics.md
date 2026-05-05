@@ -150,6 +150,8 @@ Set correct data types:
    * `DiscountAmount = TotalPrice * Discount`
    * `FinalPrice = TotalPrice - DiscountAmount`
 
+<img width="841" height="361" alt="{3F09E1E8-4F44-4240-AD91-0E45C4A98E36}" src="https://github.com/user-attachments/assets/75b32036-f79b-4b37-8ded-bebbe7e389f9" />
+
 ---
 
 ### B. Split / merge columns
@@ -161,6 +163,8 @@ Set correct data types:
    * Year
    * Month
    * Day
+
+<img width="847" height="422" alt="{A2B594DC-439B-46ED-B5C4-EDB049E6E16D}" src="https://github.com/user-attachments/assets/b2c1b0a9-868c-4db4-b4af-00c9c6b3aa74" />
 
 2. Create new column:
 
@@ -175,6 +179,10 @@ Group by:
 
 * Product → total sales (FinalPrice)
 * Region → total orders
+
+<img width="853" height="385" alt="{183F13DE-9542-49C3-A666-6A1B8B200B47}" src="https://github.com/user-attachments/assets/00920569-19d1-4ad1-a758-13a2109ffb7a" />
+
+<img width="574" height="176" alt="{6288EE52-3084-4AF1-BFCF-69F7AEDEBB07}" src="https://github.com/user-attachments/assets/638ad553-d9e9-4f29-8fbf-5fe21f09ff36" />
 
 ---
 
