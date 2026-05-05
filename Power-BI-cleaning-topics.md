@@ -681,6 +681,566 @@ After profiling, you should know:
 
 ---
 
+
+
+You’ve got two correct ways to create
+`TotalPrice = Quantity * UnitPrice`—but since you’re following the **data cleaning module**, the **expected approach is Power Query**.
+
+---
+
+# 🧱 ✅ Method 1: Power Query (recommended)
+
+### Steps:
+
+1. Go to **Home → Transform Data**
+2. In Power Query, select your table
+3. Go to **Add Column → Custom Column**
+4. Enter:
+
+```m id="tp1"
+[Quantity] * [UnitPrice]
+```
+
+5. Name it: `TotalPrice`
+6. Click **OK**
+
+---
+
+### ✅ Important:
+
+* Make sure:
+
+  * `Quantity` = Whole Number
+  * `UnitPrice` = Decimal Number
+
+👉 Otherwise calculation may fail or return wrong values
+
+---
+
+# ⚡ Faster method (no formula typing)
+
+1. Select **Quantity**
+2. Hold **Ctrl** and select **UnitPrice**
+3. Go to:
+
+   * **Add Column → Standard → Multiply**
+
+👉 Power BI will auto-create `TotalPrice`
+
+---
+
+# 📊 Method 2: DAX (less preferred for cleaning)
+
+If you want it in the data model:
+
+1. Go to **Data view**
+2. Click **New Column**
+3. Enter:
+
+```DAX id="tp2"
+TotalPrice = [Quantity] * [UnitPrice]
+```
+
+---
+
+# 🧠 Which one should you use?
+
+| Method      | When to use              |
+| ----------- | ------------------------ |
+| Power Query | Data preparation ✅       |
+| DAX         | Reporting / dynamic calc |
+
+👉 For your exercise → **use Power Query**
+
+---
+
+# 🔍 Expected result (from your dataset)
+
+| Product | Quantity | UnitPrice | TotalPrice |
+| ------- | -------- | --------- | ---------- |
+| Laptop  | 1        | 1200      | 1200       |
+| Phone   | 2        | 800       | 1600       |
+| Chair   | 4        | 150       | 600        |
+
+---
+
+# 🚨 Common mistakes
+
+* ❌ Column is text → multiplication fails
+* ❌ Using DAX when cleaning → bad practice
+* ❌ Forgetting to rename column
+
+---
+
+# 🔥 Next logical step
+
+After this, you should create:
+
+* `DiscountAmount`
+* `FinalPrice`
+
+
+---
+
+
+   
+
+You can split `OrderDate` into **Year, Month, and Day** in Power BI using **Power Query (recommended for your cleaning module)**.
+
+---
+
+# 📅 ✅ Method 1: Power Query (BEST WAY)
+
+## 🔹 Step-by-step
+
+### 1. Open Power Query
+
+* Go to **Home → Transform Data**
+
+---
+
+### 2. Make sure data type is correct
+
+* Select `OrderDate`
+* Set type to **Date** (important)
+
+👉 If it’s Text, convert first:
+
+* Transform → Data Type → Date
+
+---
+
+## 🧱 3. Extract Year
+
+* Select `OrderDate`
+* Go to:
+  **Add Column → Date → Year → Year**
+
+✔ This creates a new column: `Year`
+
+---
+
+## 🧱 4. Extract Month
+
+* Select `OrderDate`
+* Go to:
+  **Add Column → Date → Month → Month**
+
+✔ Creates: `Month (number 1–12)`
+
+👉 OR better option:
+
+* **Month Name** → January, February, etc.
+
+---
+
+## 🧱 5. Extract Day
+
+* Select `OrderDate`
+* Go to:
+  **Add Column → Date → Day → Day**
+
+✔ Creates: `Day`
+
+---
+
+# ⚡ Final result
+
+| OrderDate  | Year | Month | Day |
+| ---------- | ---- | ----- | --- |
+| 2024-01-15 | 2024 | 1     | 15  |
+
+---
+
+# 🔥 Bonus (more realistic model)
+
+Instead of splitting manually, pros often use:
+
+## 📊 “Date hierarchy”
+
+Power BI automatically creates:
+
+* Year
+* Quarter
+* Month
+* Day
+
+👉 In visuals, just use `OrderDate` → drill down
+
+---
+
+# 🧠 Advanced option (single custom column)
+
+If you want all in one step:
+
+### Add Column → Custom Column:
+
+```m id="date_split"
+Date.Year([OrderDate])
+```
+
+For month:
+
+```m id="date_month"
+Date.Month([OrderDate])
+```
+
+For day:
+
+```m id="date_day"
+Date.Day([OrderDate])
+```
+
+---
+
+# ⚠️ Common mistakes
+
+* ❌ Using Text type for date → breaks everything
+* ❌ Using DAX for cleaning → not ideal
+* ❌ Forgetting to ensure correct date format
+
+---
+
+# 🚀 tip
+> “How do you handle date fields in Power BI?”
+
+* Convert to Date type in Power Query
+* Extract Year/Month/Day if needed
+* Prefer using Date hierarchy for reporting
+* Create separate Date table for advanced models
+
+
+---
+
+**Group By** is basically how you turn raw transaction data into summary tables.
+
+# 📊 1. Product → Total Sales (FinalPrice)
+
+## 🎯 Goal:
+
+Get total revenue per product.
+
+Example output:
+
+| Product | Total Sales |
+| ------- | ----------- |
+| Laptop  | 5000        |
+| Phone   | 3200        |
+
+---
+
+## 🧱 Steps (Power Query)
+
+### 1. Open Power Query
+
+* Home → Transform Data
+
+---
+
+### 2. Select table
+
+Make sure you already have:
+
+* `Product`
+* `FinalPrice` (or TotalPrice after discount)
+
+---
+
+### 3. Group By
+
+Go to:
+👉 **Home → Group By**
+
+---
+
+### 4. Configure settings
+
+Click **Advanced** (important)
+
+Set:
+
+* **Group by:** `Product`
+* **New column name:** `Total Sales`
+* **Operation:** `Sum`
+* **Column:** `FinalPrice`
+
+---
+
+### 5. Click OK
+
+✔ You now have total sales per product.
+
+---
+
+# 🌍 2. Region → Total Orders
+
+## 🎯 Goal:
+
+Count how many orders per region.
+
+Example:
+
+| Region | Total Orders |
+| ------ | ------------ |
+| NA     | 120          |
+| Europe | 90           |
+
+---
+
+## 🧱 Steps
+
+### 1. Select table again
+
+---
+
+### 2. Group By
+
+Go to:
+👉 Home → Group By
+
+---
+
+### 3. Configure
+
+Set:
+
+* **Group by:** `Region`
+* **New column name:** `Total Orders`
+* **Operation:** `Count Rows`
+
+---
+
+### 4. Click OK
+
+✔ Now you get number of orders per region.
+
+---
+
+# 🔥 Important concept (interview gold)
+
+## Difference between Sum and Count:
+
+| Operation  | Meaning                      |
+| ---------- | ---------------------------- |
+| Sum        | Total value (sales, revenue) |
+| Count Rows | Number of records (orders)   |
+
+---
+
+# ⚠️ Common mistakes
+
+* ❌ Using Quantity instead of FinalPrice for revenue
+* ❌ Forgetting to use Advanced Group By
+* ❌ Grouping before cleaning data
+
+---
+
+# 🧠 Bonus (pro-level improvement)
+
+Instead of overwriting your data:
+
+👉 Right-click query → **Reference**
+
+Then apply Group By
+
+✔ Keeps original data intact
+✔ Best practice in real projects
+
+---
+
+# 🚀 What you just built (important!)
+
+You created two **aggregation tables**:
+
+* 📦 Product Sales Summary (for performance analysis)
+* 🌍 Region Order Summary (for geography insights)
+
+---
+
+
+  
+Walk  through both **Pivot** and **Unpivot** using your dataset idea.
+
+---
+
+# 🔄 1. PIVOT
+
+### 🎯 Goal:
+
+**Show total Quantity per Category per Region**
+
+You want a matrix like:
+
+| Region | Tech | Home |
+| ------ | ---- | ---- |
+| NA     | 50   | 30   |
+| EU     | 40   | 20   |
+
+---
+
+## 🧱 Steps (Power Query)
+
+### 1. Open Power Query
+
+* Home → Transform Data
+
+---
+
+### 2. Select required columns
+
+Make sure you have:
+
+* `Region`
+* `Category`
+* `Quantity`
+
+---
+
+### 3. Use Group By first (IMPORTANT)
+
+Pivot works best after aggregation.
+
+Go to:
+👉 **Home → Group By**
+
+Set:
+
+* Group by: `Region`, `Category`
+* New column: `Total Quantity`
+* Operation: **Sum**
+* Column: `Quantity`
+
+Click OK
+
+---
+
+### 4. Now Pivot Category
+
+1. Select **Category column**
+
+2. Go to:
+   👉 **Transform → Pivot Column**
+
+3. Settings:
+
+* Values column: `Total Quantity`
+* Advanced options: **Sum**
+
+Click OK
+
+---
+
+## ✅ Result:
+
+You now have Category columns split per Region.
+
+---
+
+# 🔄 2. UNPIVOT
+
+### 🎯 Goal:
+
+Convert:
+
+| Quantity | UnitPrice |
+
+into:
+
+| Attribute | Value |
+
+---
+
+## 🧱 Steps
+
+### 1. Select columns
+
+Select:
+
+* `Quantity`
+* `UnitPrice`
+
+---
+
+### 2. Unpivot
+
+Go to:
+👉 **Transform → Unpivot Columns**
+
+---
+
+### 3. Result
+
+You will get:
+
+| Product | Attribute | Value |
+| ------- | --------- | ----- |
+| Chair   | Quantity  | 2     |
+| Chair   | UnitPrice | 150   |
+
+---
+
+# 🧠 What is happening?
+
+## Pivot:
+
+👉 Rows → Columns
+Used for:
+
+* dashboards
+* summaries
+* matrices
+
+---
+
+## Unpivot:
+
+👉 Columns → Rows
+Used for:
+
+* normalization
+* analytics models
+* flexible reporting
+
+---
+
+# ⚠️ Common mistakes
+
+* ❌ Pivoting without grouping → wrong totals
+* ❌ Selecting wrong aggregation (Don’t use Count instead of Sum)
+* ❌ Unpivoting ID columns accidentally
+
+---
+
+# 🔥 Tips
+
+### ❓ What is Pivot?
+> Pivot converts row values into columns to summarize data, often using aggregation like SUM.
+
+---
+
+### ❓ What is Unpivot?
+> Unpivot transforms columns into attribute-value pairs to normalize data for analysis.
+
+---
+
+# 🚀 Pro insight (very important)
+
+In real projects:
+
+* Pivot → reporting layer (Power BI visuals)
+* Unpivot → data modeling (star schema preparation)
+
+---
+
+
+
+
+
+
+
+
+
+
 https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/
 
 [1]: https://learn.microsoft.com/en-in/training/modules/clean-data-power-bi/?utm_source=chatgpt.com "Clean, Transform, and Load Data in Power BI - Training | Microsoft Learn"
